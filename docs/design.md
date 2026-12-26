@@ -38,3 +38,7 @@ Loan outcomes arrive months later, so performance problems are seen with a delay
 A change in the data does not always mean the model has become worse.
 
 AI assistance: this design was drafted with Claude and reviewed by the author.
+
+## What I observed in Part 2
+The changes started in month 7, but income reached amber only in month 9 because the drop
+was gradual. Age and credit score stayed stable, and months 4-6 raised no alerts.
