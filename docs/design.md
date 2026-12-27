@@ -44,3 +44,6 @@ The changes started in month 7, but income reached amber only in month 9 because
 was gradual. Age and credit score stayed stable, and months 4-6 raised no alerts.
 
 Data drift gives an early warning, while defaults confirm later whether the model is actually wrong.
+Old vs new test: a score near 0.5 means the computer can't tell them apart. It reaches amber in month 8, one month earlier than PSI did. It looks at all features together, so it can pick up several small changes at once.
+Importance: by month 12, income and loan amount have more influence and credit score less.
+Checking features together detected the change earlier than checking them one at a time." That holds for this data; it isn't guaranteed everywhere.
