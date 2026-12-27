@@ -1,0 +1,10 @@
+month,action,outcomes_known_up_to,cohorts
+4,NORMAL,1,
+5,NORMAL,2,
+6,NORMAL,3,
+7,NORMAL,4,
+8,NORMAL,5,
+9,"WATCH: one-off breach, do not retrain",6,
+10,INVESTIGATE: sustained input drift,7,
+11,INVESTIGATE: sustained input drift,8,
+12,INVESTIGATE: sustained input drift,9,

@@ -1,0 +1,10 @@
+month,action,outcomes_known_up_to,cohorts
+4,NORMAL,1,
+5,NORMAL,2,
+6,NORMAL,3,
+7,NORMAL,4,
+8,"HOLD: data fault, do not retrain",5,
+9,"HOLD: data fault, do not retrain",6,
+10,"HOLD: data fault, do not retrain",7,
+11,"HOLD: data fault, do not retrain",8,
+12,"HOLD: data fault, do not retrain",9,

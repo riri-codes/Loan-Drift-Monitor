@@ -1,0 +1,10 @@
+month,action,outcomes_known_up_to,cohorts
+4,NORMAL,1,
+5,NORMAL,2,
+6,NORMAL,3,
+7,NORMAL,4,
+8,NORMAL,5,
+9,NORMAL,6,
+10,"WATCH: one-off breach, do not retrain",7,
+11,HOLD: candidate failed checks,8,"channel: Branch, channel: Mobile, channel: Web, employment_type: Gig, employment_type: Informal, employment_type: Salaried, employment_type: Self-Employed, tier: A, tier: B, tier: C"
+12,CANDIDATE READY: needs human approval,9,"channel: Branch, channel: Mobile, channel: Web, employment_type: Gig, employment_type: Informal, employment_type: Salaried, employment_type: Self-Employed, tier: A, tier: B, tier: C"

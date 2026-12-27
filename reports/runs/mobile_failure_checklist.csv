@@ -1,0 +1,9 @@
+month,check,passed
+11,better overall,True
+11,no cohort worse,True
+11,overall calibration within 5 points,True
+11,every cohort within 5 points,False
+12,better overall,True
+12,no cohort worse,True
+12,overall calibration within 5 points,True
+12,every cohort within 5 points,False
