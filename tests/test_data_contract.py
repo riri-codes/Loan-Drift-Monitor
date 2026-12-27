@@ -17,7 +17,7 @@ def duplicate_id(d):
     d.loc[d.index[1], "application_id"] = d["application_id"].iloc[0]
 
 def rename_column(d):
-    d.rename(columns={"channel": "source"}, inplace=True)
+    d["source"] = d.pop("channel")
 
 def old_account(d):
     d.loc[d.index[0], ["age", "account_age_days"]] = [19, 5000]
