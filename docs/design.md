@@ -47,3 +47,10 @@ Data drift gives an early warning, while defaults confirm later whether the mode
 Old vs new test: a score near 0.5 means the computer can't tell them apart. It reaches amber in month 8, one month earlier than PSI did. It looks at all features together, so it can pick up several small changes at once.
 Importance: by month 12, income and loan amount have more influence and credit score less.
 Checking features together detected the change earlier than checking them one at a time." That holds for this data; it isn't guaranteed everywhere.
+
+What month 12 tells you
+
+About 9 points of the extra defaults come from different applicants, and about 24 points from changed behaviour. So it's mostly concept drift.
+Income and loan amount are the biggest data causes.
+Applicants with a large loan compared with their income are far worse than predicted (about 67% actual, 30% expected).
+Applicants changed, but the bigger problem was that people with large loans started defaulting much more than before

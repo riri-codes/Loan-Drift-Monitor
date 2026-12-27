@@ -1,0 +1,10 @@
+month,input_alert,outcomes_known_for,performance_alert,action
+4,Green,,Not yet,OK
+5,Green,,Not yet,OK
+6,Green,,Not yet,OK
+7,Green,4.0,Green,OK
+8,Amber,5.0,Green,WATCH: review this month
+9,Amber,6.0,Green,WATCH: review this month
+10,Red,7.0,Green,WATCH: review this month
+11,Red,8.0,Green,INVESTIGATE: repeated red input alerts
+12,Red,9.0,Red,RETRAIN: build a candidate model
