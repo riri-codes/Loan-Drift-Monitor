@@ -54,3 +54,5 @@ About 9 points of the extra defaults come from different applicants, and about 2
 Income and loan amount are the biggest data causes.
 Applicants with a large loan compared with their income are far worse than predicted (about 67% actual, 30% expected).
 Applicants changed, but the bigger problem was that people with large loans started defaulting much more than before
+
+Retraining isn't automatically a fix. My system checks the new model before anyone approves it.

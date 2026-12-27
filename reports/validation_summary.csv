@@ -1,0 +1,6 @@
+scenario,false_alarms,quiet_months,input_seen_runs,input_first_known,performance_seen_runs,performance_first_known
+no_drift,0,45,0,,0,
+sudden,0,15,5,7.0,5,10.0
+gradual,0,15,5,7.8,5,14.4
+seasonal,1,35,5,10.0,5,13.2
+concept_only,0,15,0,,5,10.0
