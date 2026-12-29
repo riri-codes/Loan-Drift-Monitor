@@ -54,6 +54,8 @@ def run(name):
     lines += ["", f"## Affected features (month {peak})",
               "| Feature | PSI | Status |", "|---|---|---|"]
     lines += [f"| {r.feature} | {r.psi:.2f} | {r.status} |" for r in top.itertuples()]
+    if top["psi"].max() < 0.10:
+        lines.append("\nNo feature drifted, so applicants look unchanged.")
     if bad:
         lines.append("\nThe data failed its contract, so these scores are not trustworthy.")
     lines += ["", "## Affected cohorts",

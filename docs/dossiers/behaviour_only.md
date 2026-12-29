@@ -18,6 +18,8 @@
 | credit_utilization | 0.00 | Green |
 | existing_loans | 0.00 | Green |
 
+No feature drifted, so applicants look unchanged.
+
 ## Affected cohorts
 channel: Branch, channel: Mobile, channel: Web, employment_type: Gig, employment_type: Informal, employment_type: Salaried, employment_type: Self-Employed, tier: A, tier: B, tier: C
 

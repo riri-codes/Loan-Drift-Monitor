@@ -18,6 +18,8 @@
 | credit_utilization | 0.00 | Green |
 | existing_loans | 0.00 | Green |
 
+No feature drifted, so applicants look unchanged.
+
 ## Affected cohorts
 channel: Mobile, employment_type: Informal, tier: B, tier: C
 
