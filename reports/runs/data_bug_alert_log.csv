@@ -1,0 +1,10 @@
+month,raw_breach,confirmed_alert,held_back,decision
+4,False,False,False,NORMAL
+5,False,False,False,NORMAL
+6,False,False,False,NORMAL
+7,False,False,False,NORMAL
+8,True,True,False,"HOLD: data fault, do not retrain"
+9,True,True,False,"HOLD: data fault, do not retrain"
+10,True,True,False,"HOLD: data fault, do not retrain"
+11,True,True,False,"HOLD: data fault, do not retrain"
+12,True,True,False,"HOLD: data fault, do not retrain"

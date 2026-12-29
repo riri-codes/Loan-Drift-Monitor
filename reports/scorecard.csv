@@ -1,0 +1,8 @@
+scenario,change_starts,first_confirmed,delay_months,quiet_months,false_confirmed,breaches_held_back,final_decision
+no_drift,,,,9,0,0,NORMAL
+sudden,7,8,1,3,0,1,INVESTIGATE: sustained input drift
+gradual,7,10,3,3,0,1,INVESTIGATE: sustained input drift
+seasonal,10,11,1,7,1,1,INVESTIGATE: sustained input drift
+behaviour_only,7,11,4,3,0,1,CANDIDATE READY: needs human approval
+mobile_failure,7,11,4,3,0,1,HOLD: candidate failed checks
+data_bug,8,8,0,4,0,0,"HOLD: data fault, do not retrain"

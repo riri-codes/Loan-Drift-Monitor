@@ -1,0 +1,10 @@
+month,raw_breach,confirmed_alert,held_back,decision
+4,False,False,False,NORMAL
+5,False,False,False,NORMAL
+6,False,False,False,NORMAL
+7,True,False,True,"WATCH: one-off breach, do not retrain"
+8,True,True,False,INVESTIGATE: sustained input drift
+9,True,True,False,INVESTIGATE: sustained input drift
+10,True,True,False,INVESTIGATE: sustained input drift
+11,True,True,False,INVESTIGATE: sustained input drift
+12,True,True,False,INVESTIGATE: sustained input drift
