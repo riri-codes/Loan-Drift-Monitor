@@ -41,5 +41,4 @@ SHAP cannot detect a change in repayment behaviour. A candidate model always nee
 human approval.
 
 ## AI assistance
-Claude (Anthropic) was used to generate much of the code and drafts of the documentation.
-I ran the pipeline and am responsible for the final content.
+I used an AI assistant to speed up coding, while I defined the problem, cleaned the data, validated the results and wrote the conclusions myself.
