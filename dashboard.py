@@ -9,6 +9,7 @@ import plotly.graph_objects as go
 import streamlit as st
 import tab_concept
 import tab_data
+import tab_dossier
 
 ROOT = Path(__file__).parent
 RUNS = ROOT / "reports" / "runs"
@@ -133,6 +134,5 @@ with data_tab:
 with concept_tab:
     tab_concept.render(name, month, last_label, cohort, months, features, slices)
 
-for tab in (dossier_tab,):
-    with tab:
-        st.caption("Built in the next step.")
+with dossier_tab:
+    tab_dossier.render(name, month, gates, months)
