@@ -7,6 +7,7 @@ from pathlib import Path
 import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
+import tab_data
 
 ROOT = Path(__file__).parent
 RUNS = ROOT / "reports" / "runs"
@@ -124,6 +125,9 @@ with overview:
         "Retraining is allowed only with clean data, a sustained outcome problem "
         "and a candidate that passes every check, then human approval.")
 
-for tab in (data_tab, concept_tab, dossier_tab):
+with data_tab:
+    tab_data.render(name, month, cohort, months, features)
+
+for tab in (concept_tab, dossier_tab):
     with tab:
         st.caption("Built in the next step.")
