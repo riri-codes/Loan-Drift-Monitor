@@ -7,6 +7,7 @@ from pathlib import Path
 import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
+import tab_concept
 import tab_data
 
 ROOT = Path(__file__).parent
@@ -84,7 +85,8 @@ def chart(title, series, levels=()):
                       annotation_text=label)
     pending_from = max(month - 3, 3) + 0.5
     fig.add_vrect(x0=pending_from, x1=month + 0.5, fillcolor=GREY, opacity=0.15,
-                  line_width=0, annotation_text="labels pending")
+                  line_width=0, annotation_text="labels pending",
+                  annotation_position="bottom right")
     fig.update_layout(title=title, height=340, xaxis_title="Month",
                       xaxis_range=[3.5, month + 0.5])
     st.plotly_chart(fig)
@@ -128,6 +130,9 @@ with overview:
 with data_tab:
     tab_data.render(name, month, cohort, months, features)
 
-for tab in (concept_tab, dossier_tab):
+with concept_tab:
+    tab_concept.render(name, month, last_label, cohort, months, features, slices)
+
+for tab in (dossier_tab,):
     with tab:
         st.caption("Built in the next step.")
